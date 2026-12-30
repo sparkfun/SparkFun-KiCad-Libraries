@@ -5,7 +5,7 @@ This repository contains the SparkFun KiCad Libraries of commonly used parts. It
 
 ![SparkFun LG290P Breakout 3D](./img/SparkFun_GNSS_LG290P_Breakout_3D.png)
 
-**Note:** The SparkFun KiCad components contain internal part numbers (**PROD_ID-\***) for ease of manufacture for the SparkFun SMD lines. 
+**Note:** The SparkFun KiCad components contain internal part numbers (**PROD_ID-\***) for ease of manufacture for the SparkFun SMD lines.
 
 ## Theory
 
@@ -17,7 +17,7 @@ Additionally, SparkFun needs to assign various unique manufacturing data (ie, in
 
 ![List of SparkFun capacitors in KiCad](./img/Capacitor-List.png)
 
-We use the following naming conventions to create our 'bubble gum' parts: 
+We use the following naming conventions to create our 'bubble gum' parts:
 
 * [capacity]\_[size]\_[voltage]_[tolerance]
 * [resistance]\_[size]\_[wattage optional]_[tolerance optional]
@@ -108,12 +108,12 @@ Contents
 License
 -------------------
 
-This libraries are released under the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) license. 
+This libraries are released under the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) license.
 **You are welcome to use these libraries for commercial purposes.**
-For attribution, we ask that when you begin to sell your device using our footprint, you email us with a link to the product being sold. 
-We want bragging rights that we helped (in a very small part) to create your 8th world wonder. 
+For attribution, we ask that when you begin to sell your device using our footprint, you email us with a link to the product being sold.
+We want bragging rights that we helped (in a very small part) to create your 8th world wonder.
 We would like the opportunity to feature your device on our homepage.
 
-Please consider contributing back to these libraries or others to help the open-source hardware community continue to thrive and grow! 
+Please consider contributing back to these libraries or others to help the open-source hardware community continue to thrive and grow!
 
 - Your friends at SparkFun
